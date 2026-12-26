@@ -1,0 +1,9 @@
+node_modules/
+out/video.mp4
+out/previews/
+.remotion/
+.DS_Store
+*.log
+__pycache__/
+public/audio/
+public/*.wav

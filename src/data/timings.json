@@ -1,0 +1,2307 @@
+{
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "-6%",
+  "fps": 30,
+  "totalDurationMs": 72132.0,
+  "totalDurationS": 72.132,
+  "totalFrames": 2164,
+  "scenes": [
+    {
+      "id": 1,
+      "key": "hook",
+      "titleCard": "VÌ SAO?",
+      "palette": "autumn",
+      "text": "Một ông lão ngày ăn củ chuối, sung luộc, dù cất sẵn ba mươi đồng bạc và ba sào vườn. Vì sao ông lại tự đày mình đến thế?",
+      "startMs": 0.0,
+      "audioStartMs": 450.0,
+      "audioEndMs": 9954.0,
+      "endMs": 10504.0,
+      "audioDurationMs": 9504.0,
+      "wordCount": 29,
+      "words": [
+        {
+          "text": "Một",
+          "startMs": 550.0,
+          "endMs": 975.5
+        },
+        {
+          "text": "ông",
+          "startMs": 975.5,
+          "endMs": 1175.0
+        },
+        {
+          "text": "lão",
+          "startMs": 1175.0,
+          "endMs": 1401.1
+        },
+        {
+          "text": "ngày",
+          "startMs": 1401.1,
+          "endMs": 1680.3
+        },
+        {
+          "text": "ăn",
+          "startMs": 1680.3,
+          "endMs": 1879.8
+        },
+        {
+          "text": "củ",
+          "startMs": 1879.8,
+          "endMs": 2079.2
+        },
+        {
+          "text": "chuối,",
+          "startMs": 2079.2,
+          "endMs": 2504.8
+        },
+        {
+          "text": "sung",
+          "startMs": 2677.7,
+          "endMs": 2970.2
+        },
+        {
+          "text": "luộc,",
+          "startMs": 2970.2,
+          "endMs": 3262.7
+        },
+        {
+          "text": "dù",
+          "startMs": 3475.5,
+          "endMs": 3768.1
+        },
+        {
+          "text": "cất",
+          "startMs": 3768.1,
+          "endMs": 3941.0
+        },
+        {
+          "text": "sẵn",
+          "startMs": 3941.0,
+          "endMs": 4246.8
+        },
+        {
+          "text": "ba",
+          "startMs": 4246.8,
+          "endMs": 4433.0
+        },
+        {
+          "text": "mươi",
+          "startMs": 4433.0,
+          "endMs": 4565.9
+        },
+        {
+          "text": "đồng",
+          "startMs": 4566.0,
+          "endMs": 4792.0
+        },
+        {
+          "text": "bạc",
+          "startMs": 4792.0,
+          "endMs": 5018.1
+        },
+        {
+          "text": "và",
+          "startMs": 5018.1,
+          "endMs": 5204.2
+        },
+        {
+          "text": "ba",
+          "startMs": 5204.2,
+          "endMs": 5403.7
+        },
+        {
+          "text": "sào",
+          "startMs": 5403.7,
+          "endMs": 5629.8
+        },
+        {
+          "text": "vườn.",
+          "startMs": 5629.8,
+          "endMs": 5949.0
+        },
+        {
+          "text": "Vì",
+          "startMs": 6843.1,
+          "endMs": 7122.3
+        },
+        {
+          "text": "sao",
+          "startMs": 7122.3,
+          "endMs": 7388.3
+        },
+        {
+          "text": "ông",
+          "startMs": 7388.3,
+          "endMs": 7614.4
+        },
+        {
+          "text": "lại",
+          "startMs": 7614.4,
+          "endMs": 7787.2
+        },
+        {
+          "text": "tự",
+          "startMs": 7787.2,
+          "endMs": 8053.2
+        },
+        {
+          "text": "đày",
+          "startMs": 8053.2,
+          "endMs": 8239.4
+        },
+        {
+          "text": "mình",
+          "startMs": 8239.4,
+          "endMs": 8505.3
+        },
+        {
+          "text": "đến",
+          "startMs": 8505.3,
+          "endMs": 8704.8
+        },
+        {
+          "text": "thế?",
+          "startMs": 8704.8,
+          "endMs": 9063.8
+        }
+      ],
+      "chunks": [
+        {
+          "startMs": 550.0,
+          "endMs": 2504.8,
+          "words": [
+            {
+              "text": "Một",
+              "startMs": 550.0,
+              "endMs": 975.5
+            },
+            {
+              "text": "ông",
+              "startMs": 975.5,
+              "endMs": 1175.0
+            },
+            {
+              "text": "lão",
+              "startMs": 1175.0,
+              "endMs": 1401.1
+            },
+            {
+              "text": "ngày",
+              "startMs": 1401.1,
+              "endMs": 1680.3
+            },
+            {
+              "text": "ăn",
+              "startMs": 1680.3,
+              "endMs": 1879.8
+            },
+            {
+              "text": "củ",
+              "startMs": 1879.8,
+              "endMs": 2079.2
+            },
+            {
+              "text": "chuối,",
+              "startMs": 2079.2,
+              "endMs": 2504.8
+            }
+          ]
+        },
+        {
+          "startMs": 2677.7,
+          "endMs": 5018.1,
+          "words": [
+            {
+              "text": "sung",
+              "startMs": 2677.7,
+              "endMs": 2970.2
+            },
+            {
+              "text": "luộc,",
+              "startMs": 2970.2,
+              "endMs": 3262.7
+            },
+            {
+              "text": "dù",
+              "startMs": 3475.5,
+              "endMs": 3768.1
+            },
+            {
+              "text": "cất",
+              "startMs": 3768.1,
+              "endMs": 3941.0
+            },
+            {
+              "text": "sẵn",
+              "startMs": 3941.0,
+              "endMs": 4246.8
+            },
+            {
+              "text": "ba",
+              "startMs": 4246.8,
+              "endMs": 4433.0
+            },
+            {
+              "text": "mươi",
+              "startMs": 4433.0,
+              "endMs": 4565.9
+            },
+            {
+              "text": "đồng",
+              "startMs": 4566.0,
+              "endMs": 4792.0
+            },
+            {
+              "text": "bạc",
+              "startMs": 4792.0,
+              "endMs": 5018.1
+            }
+          ]
+        },
+        {
+          "startMs": 5018.1,
+          "endMs": 5949.0,
+          "words": [
+            {
+              "text": "và",
+              "startMs": 5018.1,
+              "endMs": 5204.2
+            },
+            {
+              "text": "ba",
+              "startMs": 5204.2,
+              "endMs": 5403.7
+            },
+            {
+              "text": "sào",
+              "startMs": 5403.7,
+              "endMs": 5629.8
+            },
+            {
+              "text": "vườn.",
+              "startMs": 5629.8,
+              "endMs": 5949.0
+            }
+          ]
+        },
+        {
+          "startMs": 6843.1,
+          "endMs": 9063.8,
+          "words": [
+            {
+              "text": "Vì",
+              "startMs": 6843.1,
+              "endMs": 7122.3
+            },
+            {
+              "text": "sao",
+              "startMs": 7122.3,
+              "endMs": 7388.3
+            },
+            {
+              "text": "ông",
+              "startMs": 7388.3,
+              "endMs": 7614.4
+            },
+            {
+              "text": "lại",
+              "startMs": 7614.4,
+              "endMs": 7787.2
+            },
+            {
+              "text": "tự",
+              "startMs": 7787.2,
+              "endMs": 8053.2
+            },
+            {
+              "text": "đày",
+              "startMs": 8053.2,
+              "endMs": 8239.4
+            },
+            {
+              "text": "mình",
+              "startMs": 8239.4,
+              "endMs": 8505.3
+            },
+            {
+              "text": "đến",
+              "startMs": 8505.3,
+              "endMs": 8704.8
+            },
+            {
+              "text": "thế?",
+              "startMs": 8704.8,
+              "endMs": 9063.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "key": "cover",
+      "titleCard": "NAM CAO · 1943",
+      "palette": "autumn",
+      "text": "Đó là Lão Hạc, truyện ngắn ám ảnh của nhà văn Nam Cao, ra đời năm một nghìn chín trăm bốn mươi ba.",
+      "startMs": 10504.0,
+      "audioStartMs": 10754.0,
+      "audioEndMs": 17546.0,
+      "endMs": 18196.0,
+      "audioDurationMs": 6792.0,
+      "wordCount": 17,
+      "words": [
+        {
+          "text": "Đó",
+          "startMs": 10854.0,
+          "endMs": 11173.2
+        },
+        {
+          "text": "là",
+          "startMs": 11173.2,
+          "endMs": 11292.8
+        },
+        {
+          "text": "Lão",
+          "startMs": 11292.8,
+          "endMs": 11532.2
+        },
+        {
+          "text": "Hạc,",
+          "startMs": 11532.2,
+          "endMs": 11838.0
+        },
+        {
+          "text": "truyện",
+          "startMs": 12050.8,
+          "endMs": 12276.9
+        },
+        {
+          "text": "ngắn",
+          "startMs": 12276.9,
+          "endMs": 12596.0
+        },
+        {
+          "text": "ám",
+          "startMs": 12596.0,
+          "endMs": 12822.1
+        },
+        {
+          "text": "ảnh",
+          "startMs": 12822.1,
+          "endMs": 13074.7
+        },
+        {
+          "text": "của",
+          "startMs": 13074.8,
+          "endMs": 13207.7
+        },
+        {
+          "text": "nhà",
+          "startMs": 13207.7,
+          "endMs": 13447.1
+        },
+        {
+          "text": "văn",
+          "startMs": 13447.1,
+          "endMs": 13646.5
+        },
+        {
+          "text": "Nam",
+          "startMs": 13646.5,
+          "endMs": 13846.0
+        },
+        {
+          "text": "Cao,",
+          "startMs": 13846.0,
+          "endMs": 14231.7
+        },
+        {
+          "text": "ra",
+          "startMs": 14417.8,
+          "endMs": 14643.9
+        },
+        {
+          "text": "đời",
+          "startMs": 14643.9,
+          "endMs": 14909.8
+        },
+        {
+          "text": "năm",
+          "startMs": 14909.8,
+          "endMs": 15082.7
+        },
+        {
+          "text": "1943.",
+          "startMs": 15082.7,
+          "endMs": 16651.9
+        }
+      ],
+      "chunks": [
+        {
+          "startMs": 10854.0,
+          "endMs": 13207.7,
+          "words": [
+            {
+              "text": "Đó",
+              "startMs": 10854.0,
+              "endMs": 11173.2
+            },
+            {
+              "text": "là",
+              "startMs": 11173.2,
+              "endMs": 11292.8
+            },
+            {
+              "text": "Lão",
+              "startMs": 11292.8,
+              "endMs": 11532.2
+            },
+            {
+              "text": "Hạc,",
+              "startMs": 11532.2,
+              "endMs": 11838.0
+            },
+            {
+              "text": "truyện",
+              "startMs": 12050.8,
+              "endMs": 12276.9
+            },
+            {
+              "text": "ngắn",
+              "startMs": 12276.9,
+              "endMs": 12596.0
+            },
+            {
+              "text": "ám",
+              "startMs": 12596.0,
+              "endMs": 12822.1
+            },
+            {
+              "text": "ảnh",
+              "startMs": 12822.1,
+              "endMs": 13074.7
+            },
+            {
+              "text": "của",
+              "startMs": 13074.8,
+              "endMs": 13207.7
+            }
+          ]
+        },
+        {
+          "startMs": 13207.7,
+          "endMs": 16651.9,
+          "words": [
+            {
+              "text": "nhà",
+              "startMs": 13207.7,
+              "endMs": 13447.1
+            },
+            {
+              "text": "văn",
+              "startMs": 13447.1,
+              "endMs": 13646.5
+            },
+            {
+              "text": "Nam",
+              "startMs": 13646.5,
+              "endMs": 13846.0
+            },
+            {
+              "text": "Cao,",
+              "startMs": 13846.0,
+              "endMs": 14231.7
+            },
+            {
+              "text": "ra",
+              "startMs": 14417.8,
+              "endMs": 14643.9
+            },
+            {
+              "text": "đời",
+              "startMs": 14643.9,
+              "endMs": 14909.8
+            },
+            {
+              "text": "năm",
+              "startMs": 14909.8,
+              "endMs": 15082.7
+            },
+            {
+              "text": "1943.",
+              "startMs": 15082.7,
+              "endMs": 16651.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "key": "son",
+      "titleCard": "ĐỒN ĐIỀN CAO SU",
+      "palette": "autumn",
+      "text": "Lão nghèo đến mức con trai không đủ tiền cưới vợ, đành phẫn chí bỏ làng đi làm phu đồn điền cao su, biệt tăm suốt mấy năm.",
+      "startMs": 18196.0,
+      "audioStartMs": 18446.0,
+      "audioEndMs": 26462.0,
+      "endMs": 27062.0,
+      "audioDurationMs": 8016.0,
+      "wordCount": 28,
+      "words": [
+        {
+          "text": "Lão",
+          "startMs": 18546.0,
+          "endMs": 18891.8
+        },
+        {
+          "text": "nghèo",
+          "startMs": 18891.8,
+          "endMs": 19157.7
+        },
+        {
+          "text": "đến",
+          "startMs": 19157.7,
+          "endMs": 19343.9
+        },
+        {
+          "text": "mức",
+          "startMs": 19343.9,
+          "endMs": 19503.5
+        },
+        {
+          "text": "con",
+          "startMs": 19503.5,
+          "endMs": 19702.9
+        },
+        {
+          "text": "trai",
+          "startMs": 19702.9,
+          "endMs": 19942.3
+        },
+        {
+          "text": "không",
+          "startMs": 19942.3,
+          "endMs": 20168.3
+        },
+        {
+          "text": "đủ",
+          "startMs": 20168.3,
+          "endMs": 20341.2
+        },
+        {
+          "text": "tiền",
+          "startMs": 20341.2,
+          "endMs": 20593.9
+        },
+        {
+          "text": "cưới",
+          "startMs": 20593.9,
+          "endMs": 20819.9
+        },
+        {
+          "text": "vợ,",
+          "startMs": 20819.9,
+          "endMs": 21232.2
+        },
+        {
+          "text": "đành",
+          "startMs": 21418.3,
+          "endMs": 21657.7
+        },
+        {
+          "text": "phẫn",
+          "startMs": 21657.7,
+          "endMs": 21870.5
+        },
+        {
+          "text": "chí",
+          "startMs": 21870.5,
+          "endMs": 22109.8
+        },
+        {
+          "text": "bỏ",
+          "startMs": 22109.8,
+          "endMs": 22296.0
+        },
+        {
+          "text": "làng",
+          "startMs": 22296.0,
+          "endMs": 22575.2
+        },
+        {
+          "text": "đi",
+          "startMs": 22575.2,
+          "endMs": 22721.5
+        },
+        {
+          "text": "làm",
+          "startMs": 22721.5,
+          "endMs": 22960.9
+        },
+        {
+          "text": "phu",
+          "startMs": 22960.9,
+          "endMs": 23160.3
+        },
+        {
+          "text": "đồn",
+          "startMs": 23160.4,
+          "endMs": 23373.1
+        },
+        {
+          "text": "điền",
+          "startMs": 23373.1,
+          "endMs": 23572.6
+        },
+        {
+          "text": "cao",
+          "startMs": 23572.6,
+          "endMs": 23745.5
+        },
+        {
+          "text": "su,",
+          "startMs": 23745.5,
+          "endMs": 24144.4
+        },
+        {
+          "text": "biệt",
+          "startMs": 24330.6,
+          "endMs": 24596.5
+        },
+        {
+          "text": "tăm",
+          "startMs": 24596.5,
+          "endMs": 24809.3
+        },
+        {
+          "text": "suốt",
+          "startMs": 24809.3,
+          "endMs": 25048.7
+        },
+        {
+          "text": "mấy",
+          "startMs": 25048.7,
+          "endMs": 25234.8
+        },
+        {
+          "text": "năm.",
+          "startMs": 25234.8,
+          "endMs": 25554.0
+        }
+      ],
+      "chunks": [
+        {
+          "startMs": 18546.0,
+          "endMs": 20593.9,
+          "words": [
+            {
+              "text": "Lão",
+              "startMs": 18546.0,
+              "endMs": 18891.8
+            },
+            {
+              "text": "nghèo",
+              "startMs": 18891.8,
+              "endMs": 19157.7
+            },
+            {
+              "text": "đến",
+              "startMs": 19157.7,
+              "endMs": 19343.9
+            },
+            {
+              "text": "mức",
+              "startMs": 19343.9,
+              "endMs": 19503.5
+            },
+            {
+              "text": "con",
+              "startMs": 19503.5,
+              "endMs": 19702.9
+            },
+            {
+              "text": "trai",
+              "startMs": 19702.9,
+              "endMs": 19942.3
+            },
+            {
+              "text": "không",
+              "startMs": 19942.3,
+              "endMs": 20168.3
+            },
+            {
+              "text": "đủ",
+              "startMs": 20168.3,
+              "endMs": 20341.2
+            },
+            {
+              "text": "tiền",
+              "startMs": 20341.2,
+              "endMs": 20593.9
+            }
+          ]
+        },
+        {
+          "startMs": 20593.9,
+          "endMs": 22960.9,
+          "words": [
+            {
+              "text": "cưới",
+              "startMs": 20593.9,
+              "endMs": 20819.9
+            },
+            {
+              "text": "vợ,",
+              "startMs": 20819.9,
+              "endMs": 21232.2
+            },
+            {
+              "text": "đành",
+              "startMs": 21418.3,
+              "endMs": 21657.7
+            },
+            {
+              "text": "phẫn",
+              "startMs": 21657.7,
+              "endMs": 21870.5
+            },
+            {
+              "text": "chí",
+              "startMs": 21870.5,
+              "endMs": 22109.8
+            },
+            {
+              "text": "bỏ",
+              "startMs": 22109.8,
+              "endMs": 22296.0
+            },
+            {
+              "text": "làng",
+              "startMs": 22296.0,
+              "endMs": 22575.2
+            },
+            {
+              "text": "đi",
+              "startMs": 22575.2,
+              "endMs": 22721.5
+            },
+            {
+              "text": "làm",
+              "startMs": 22721.5,
+              "endMs": 22960.9
+            }
+          ]
+        },
+        {
+          "startMs": 22960.9,
+          "endMs": 24144.4,
+          "words": [
+            {
+              "text": "phu",
+              "startMs": 22960.9,
+              "endMs": 23160.3
+            },
+            {
+              "text": "đồn",
+              "startMs": 23160.4,
+              "endMs": 23373.1
+            },
+            {
+              "text": "điền",
+              "startMs": 23373.1,
+              "endMs": 23572.6
+            },
+            {
+              "text": "cao",
+              "startMs": 23572.6,
+              "endMs": 23745.5
+            },
+            {
+              "text": "su,",
+              "startMs": 23745.5,
+              "endMs": 24144.4
+            }
+          ]
+        },
+        {
+          "startMs": 24330.6,
+          "endMs": 25554.0,
+          "words": [
+            {
+              "text": "biệt",
+              "startMs": 24330.6,
+              "endMs": 24596.5
+            },
+            {
+              "text": "tăm",
+              "startMs": 24596.5,
+              "endMs": 24809.3
+            },
+            {
+              "text": "suốt",
+              "startMs": 24809.3,
+              "endMs": 25048.7
+            },
+            {
+              "text": "mấy",
+              "startMs": 25048.7,
+              "endMs": 25234.8
+            },
+            {
+              "text": "năm.",
+              "startMs": 25234.8,
+              "endMs": 25554.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "key": "cau_vang",
+      "titleCard": "BÁN CẬU VÀNG",
+      "palette": "tragedy",
+      "text": "Ở nhà, chỉ còn cậu Vàng bầu bạn. Tới khi cạn đường sống, lão buộc phải bán nó. Chiều hôm ấy, ông lão râu bạc ngồi bên ông giáo, khóc hu hu như một đứa trẻ.",
+      "startMs": 27062.0,
+      "audioStartMs": 27312.0,
+      "audioEndMs": 40200.0,
+      "endMs": 40850.0,
+      "audioDurationMs": 12888.0,
+      "wordCount": 36,
+      "words": [
+        {
+          "text": "Ở",
+          "startMs": 27412.0,
+          "endMs": 27638.1
+        },
+        {
+          "text": "nhà,",
+          "startMs": 27638.1,
+          "endMs": 28076.9
+        },
+        {
+          "text": "chỉ",
+          "startMs": 28236.5,
+          "endMs": 28449.2
+        },
+        {
+          "text": "còn",
+          "startMs": 28449.2,
+          "endMs": 28715.2
+        },
+        {
+          "text": "cậu",
+          "startMs": 28715.2,
+          "endMs": 28981.2
+        },
+        {
+          "text": "Vàng",
+          "startMs": 28981.2,
+          "endMs": 29233.8
+        },
+        {
+          "text": "bầu",
+          "startMs": 29233.8,
+          "endMs": 29433.2
+        },
+        {
+          "text": "bạn.",
+          "startMs": 29433.3,
+          "endMs": 29858.8
+        },
+        {
+          "text": "Tới",
+          "startMs": 30753.0,
+          "endMs": 31045.5
+        },
+        {
+          "text": "khi",
+          "startMs": 31045.5,
+          "endMs": 31245.0
+        },
+        {
+          "text": "cạn",
+          "startMs": 31245.0,
+          "endMs": 31524.2
+        },
+        {
+          "text": "đường",
+          "startMs": 31524.2,
+          "endMs": 31697.1
+        },
+        {
+          "text": "sống,",
+          "startMs": 31697.1,
+          "endMs": 32096.0
+        },
+        {
+          "text": "lão",
+          "startMs": 32255.6,
+          "endMs": 32574.8
+        },
+        {
+          "text": "buộc",
+          "startMs": 32574.8,
+          "endMs": 32787.5
+        },
+        {
+          "text": "phải",
+          "startMs": 32787.5,
+          "endMs": 32973.7
+        },
+        {
+          "text": "bán",
+          "startMs": 32973.7,
+          "endMs": 33226.4
+        },
+        {
+          "text": "nó.",
+          "startMs": 33226.4,
+          "endMs": 33598.7
+        },
+        {
+          "text": "Chiều",
+          "startMs": 34489.7,
+          "endMs": 34782.2
+        },
+        {
+          "text": "hôm",
+          "startMs": 34782.2,
+          "endMs": 34995.0
+        },
+        {
+          "text": "ấy,",
+          "startMs": 34995.0,
+          "endMs": 35340.7
+        },
+        {
+          "text": "ông",
+          "startMs": 35500.3,
+          "endMs": 35739.7
+        },
+        {
+          "text": "lão",
+          "startMs": 35739.7,
+          "endMs": 35979.0
+        },
+        {
+          "text": "râu",
+          "startMs": 35979.0,
+          "endMs": 36112.0
+        },
+        {
+          "text": "bạc",
+          "startMs": 36112.0,
+          "endMs": 36311.5
+        },
+        {
+          "text": "ngồi",
+          "startMs": 36311.5,
+          "endMs": 36564.1
+        },
+        {
+          "text": "bên",
+          "startMs": 36564.1,
+          "endMs": 36803.5
+        },
+        {
+          "text": "ông",
+          "startMs": 36803.5,
+          "endMs": 36989.7
+        },
+        {
+          "text": "giáo,",
+          "startMs": 36989.7,
+          "endMs": 37388.6
+        },
+        {
+          "text": "khóc",
+          "startMs": 37561.5,
+          "endMs": 37840.7
+        },
+        {
+          "text": "hu",
+          "startMs": 37840.7,
+          "endMs": 38026.9
+        },
+        {
+          "text": "hu",
+          "startMs": 38026.9,
+          "endMs": 38253.0
+        },
+        {
+          "text": "như",
+          "startMs": 38253.0,
+          "endMs": 38452.4
+        },
+        {
+          "text": "một",
+          "startMs": 38452.4,
+          "endMs": 38638.6
+        },
+        {
+          "text": "đứa",
+          "startMs": 38638.6,
+          "endMs": 38824.7
+        },
+        {
+          "text": "trẻ.",
+          "startMs": 38824.8,
+          "endMs": 39303.5
+        }
+      ],
+      "chunks": [
+        {
+          "startMs": 27412.0,
+          "endMs": 29858.8,
+          "words": [
+            {
+              "text": "Ở",
+              "startMs": 27412.0,
+              "endMs": 27638.1
+            },
+            {
+              "text": "nhà,",
+              "startMs": 27638.1,
+              "endMs": 28076.9
+            },
+            {
+              "text": "chỉ",
+              "startMs": 28236.5,
+              "endMs": 28449.2
+            },
+            {
+              "text": "còn",
+              "startMs": 28449.2,
+              "endMs": 28715.2
+            },
+            {
+              "text": "cậu",
+              "startMs": 28715.2,
+              "endMs": 28981.2
+            },
+            {
+              "text": "Vàng",
+              "startMs": 28981.2,
+              "endMs": 29233.8
+            },
+            {
+              "text": "bầu",
+              "startMs": 29233.8,
+              "endMs": 29433.2
+            },
+            {
+              "text": "bạn.",
+              "startMs": 29433.3,
+              "endMs": 29858.8
+            }
+          ]
+        },
+        {
+          "startMs": 30753.0,
+          "endMs": 32096.0,
+          "words": [
+            {
+              "text": "Tới",
+              "startMs": 30753.0,
+              "endMs": 31045.5
+            },
+            {
+              "text": "khi",
+              "startMs": 31045.5,
+              "endMs": 31245.0
+            },
+            {
+              "text": "cạn",
+              "startMs": 31245.0,
+              "endMs": 31524.2
+            },
+            {
+              "text": "đường",
+              "startMs": 31524.2,
+              "endMs": 31697.1
+            },
+            {
+              "text": "sống,",
+              "startMs": 31697.1,
+              "endMs": 32096.0
+            }
+          ]
+        },
+        {
+          "startMs": 32255.6,
+          "endMs": 33598.7,
+          "words": [
+            {
+              "text": "lão",
+              "startMs": 32255.6,
+              "endMs": 32574.8
+            },
+            {
+              "text": "buộc",
+              "startMs": 32574.8,
+              "endMs": 32787.5
+            },
+            {
+              "text": "phải",
+              "startMs": 32787.5,
+              "endMs": 32973.7
+            },
+            {
+              "text": "bán",
+              "startMs": 32973.7,
+              "endMs": 33226.4
+            },
+            {
+              "text": "nó.",
+              "startMs": 33226.4,
+              "endMs": 33598.7
+            }
+          ]
+        },
+        {
+          "startMs": 34489.7,
+          "endMs": 36803.5,
+          "words": [
+            {
+              "text": "Chiều",
+              "startMs": 34489.7,
+              "endMs": 34782.2
+            },
+            {
+              "text": "hôm",
+              "startMs": 34782.2,
+              "endMs": 34995.0
+            },
+            {
+              "text": "ấy,",
+              "startMs": 34995.0,
+              "endMs": 35340.7
+            },
+            {
+              "text": "ông",
+              "startMs": 35500.3,
+              "endMs": 35739.7
+            },
+            {
+              "text": "lão",
+              "startMs": 35739.7,
+              "endMs": 35979.0
+            },
+            {
+              "text": "râu",
+              "startMs": 35979.0,
+              "endMs": 36112.0
+            },
+            {
+              "text": "bạc",
+              "startMs": 36112.0,
+              "endMs": 36311.5
+            },
+            {
+              "text": "ngồi",
+              "startMs": 36311.5,
+              "endMs": 36564.1
+            },
+            {
+              "text": "bên",
+              "startMs": 36564.1,
+              "endMs": 36803.5
+            }
+          ]
+        },
+        {
+          "startMs": 36803.5,
+          "endMs": 39303.5,
+          "words": [
+            {
+              "text": "ông",
+              "startMs": 36803.5,
+              "endMs": 36989.7
+            },
+            {
+              "text": "giáo,",
+              "startMs": 36989.7,
+              "endMs": 37388.6
+            },
+            {
+              "text": "khóc",
+              "startMs": 37561.5,
+              "endMs": 37840.7
+            },
+            {
+              "text": "hu",
+              "startMs": 37840.7,
+              "endMs": 38026.9
+            },
+            {
+              "text": "hu",
+              "startMs": 38026.9,
+              "endMs": 38253.0
+            },
+            {
+              "text": "như",
+              "startMs": 38253.0,
+              "endMs": 38452.4
+            },
+            {
+              "text": "một",
+              "startMs": 38452.4,
+              "endMs": 38638.6
+            },
+            {
+              "text": "đứa",
+              "startMs": 38638.6,
+              "endMs": 38824.7
+            },
+            {
+              "text": "trẻ.",
+              "startMs": 38824.8,
+              "endMs": 39303.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "key": "entrust",
+      "titleCard": "LỜI GỬI GẮM",
+      "palette": "tragedy",
+      "text": "Rồi lão mang gửi ông giáo văn tự ba sào vườn để dành cho con trai, cùng ba mươi đồng bạc nhờ hàng xóm lo hộ ma chay.",
+      "startMs": 40850.0,
+      "audioStartMs": 41100.0,
+      "audioEndMs": 48564.0,
+      "endMs": 49164.0,
+      "audioDurationMs": 7464.0,
+      "wordCount": 28,
+      "words": [
+        {
+          "text": "Rồi",
+          "startMs": 41200.0,
+          "endMs": 41505.8
+        },
+        {
+          "text": "lão",
+          "startMs": 41505.8,
+          "endMs": 41758.5
+        },
+        {
+          "text": "mang",
+          "startMs": 41758.5,
+          "endMs": 41971.2
+        },
+        {
+          "text": "gửi",
+          "startMs": 41971.3,
+          "endMs": 42157.5
+        },
+        {
+          "text": "ông",
+          "startMs": 42157.5,
+          "endMs": 42370.2
+        },
+        {
+          "text": "giáo",
+          "startMs": 42370.2,
+          "endMs": 42609.6
+        },
+        {
+          "text": "văn",
+          "startMs": 42609.6,
+          "endMs": 42822.3
+        },
+        {
+          "text": "tự",
+          "startMs": 42822.3,
+          "endMs": 43021.8
+        },
+        {
+          "text": "ba",
+          "startMs": 43021.8,
+          "endMs": 43194.7
+        },
+        {
+          "text": "sào",
+          "startMs": 43194.7,
+          "endMs": 43434.0
+        },
+        {
+          "text": "vườn",
+          "startMs": 43434.0,
+          "endMs": 43726.6
+        },
+        {
+          "text": "để",
+          "startMs": 43726.6,
+          "endMs": 43846.2
+        },
+        {
+          "text": "dành",
+          "startMs": 43846.3,
+          "endMs": 44072.3
+        },
+        {
+          "text": "cho",
+          "startMs": 44072.3,
+          "endMs": 44192.0
+        },
+        {
+          "text": "con",
+          "startMs": 44192.0,
+          "endMs": 44404.8
+        },
+        {
+          "text": "trai,",
+          "startMs": 44404.8,
+          "endMs": 44777.1
+        },
+        {
+          "text": "cùng",
+          "startMs": 44963.3,
+          "endMs": 45216.0
+        },
+        {
+          "text": "ba",
+          "startMs": 45216.0,
+          "endMs": 45388.8
+        },
+        {
+          "text": "mươi",
+          "startMs": 45388.8,
+          "endMs": 45521.8
+        },
+        {
+          "text": "đồng",
+          "startMs": 45521.8,
+          "endMs": 45721.2
+        },
+        {
+          "text": "bạc",
+          "startMs": 45721.3,
+          "endMs": 45947.3
+        },
+        {
+          "text": "nhờ",
+          "startMs": 45947.3,
+          "endMs": 46186.7
+        },
+        {
+          "text": "hàng",
+          "startMs": 46186.7,
+          "endMs": 46412.7
+        },
+        {
+          "text": "xóm",
+          "startMs": 46412.8,
+          "endMs": 46731.9
+        },
+        {
+          "text": "lo",
+          "startMs": 46731.9,
+          "endMs": 46904.8
+        },
+        {
+          "text": "hộ",
+          "startMs": 46904.8,
+          "endMs": 47117.5
+        },
+        {
+          "text": "ma",
+          "startMs": 47117.5,
+          "endMs": 47317.0
+        },
+        {
+          "text": "chay.",
+          "startMs": 47317.0,
+          "endMs": 47662.8
+        }
+      ],
+      "chunks": [
+        {
+          "startMs": 41200.0,
+          "endMs": 43194.7,
+          "words": [
+            {
+              "text": "Rồi",
+              "startMs": 41200.0,
+              "endMs": 41505.8
+            },
+            {
+              "text": "lão",
+              "startMs": 41505.8,
+              "endMs": 41758.5
+            },
+            {
+              "text": "mang",
+              "startMs": 41758.5,
+              "endMs": 41971.2
+            },
+            {
+              "text": "gửi",
+              "startMs": 41971.3,
+              "endMs": 42157.5
+            },
+            {
+              "text": "ông",
+              "startMs": 42157.5,
+              "endMs": 42370.2
+            },
+            {
+              "text": "giáo",
+              "startMs": 42370.2,
+              "endMs": 42609.6
+            },
+            {
+              "text": "văn",
+              "startMs": 42609.6,
+              "endMs": 42822.3
+            },
+            {
+              "text": "tự",
+              "startMs": 42822.3,
+              "endMs": 43021.8
+            },
+            {
+              "text": "ba",
+              "startMs": 43021.8,
+              "endMs": 43194.7
+            }
+          ]
+        },
+        {
+          "startMs": 43194.7,
+          "endMs": 44777.1,
+          "words": [
+            {
+              "text": "sào",
+              "startMs": 43194.7,
+              "endMs": 43434.0
+            },
+            {
+              "text": "vườn",
+              "startMs": 43434.0,
+              "endMs": 43726.6
+            },
+            {
+              "text": "để",
+              "startMs": 43726.6,
+              "endMs": 43846.2
+            },
+            {
+              "text": "dành",
+              "startMs": 43846.3,
+              "endMs": 44072.3
+            },
+            {
+              "text": "cho",
+              "startMs": 44072.3,
+              "endMs": 44192.0
+            },
+            {
+              "text": "con",
+              "startMs": 44192.0,
+              "endMs": 44404.8
+            },
+            {
+              "text": "trai,",
+              "startMs": 44404.8,
+              "endMs": 44777.1
+            }
+          ]
+        },
+        {
+          "startMs": 44963.3,
+          "endMs": 46904.8,
+          "words": [
+            {
+              "text": "cùng",
+              "startMs": 44963.3,
+              "endMs": 45216.0
+            },
+            {
+              "text": "ba",
+              "startMs": 45216.0,
+              "endMs": 45388.8
+            },
+            {
+              "text": "mươi",
+              "startMs": 45388.8,
+              "endMs": 45521.8
+            },
+            {
+              "text": "đồng",
+              "startMs": 45521.8,
+              "endMs": 45721.2
+            },
+            {
+              "text": "bạc",
+              "startMs": 45721.3,
+              "endMs": 45947.3
+            },
+            {
+              "text": "nhờ",
+              "startMs": 45947.3,
+              "endMs": 46186.7
+            },
+            {
+              "text": "hàng",
+              "startMs": 46186.7,
+              "endMs": 46412.7
+            },
+            {
+              "text": "xóm",
+              "startMs": 46412.8,
+              "endMs": 46731.9
+            },
+            {
+              "text": "lo",
+              "startMs": 46731.9,
+              "endMs": 46904.8
+            }
+          ]
+        },
+        {
+          "startMs": 46904.8,
+          "endMs": 47662.8,
+          "words": [
+            {
+              "text": "hộ",
+              "startMs": 46904.8,
+              "endMs": 47117.5
+            },
+            {
+              "text": "ma",
+              "startMs": 47117.5,
+              "endMs": 47317.0
+            },
+            {
+              "text": "chay.",
+              "startMs": 47317.0,
+              "endMs": 47662.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "key": "twist",
+      "titleCard": "SỰ THẬT CUỐI CÙNG",
+      "palette": "tragedy",
+      "text": "Ngỡ tưởng lão thay lòng khi Binh Tư kể lão xin bả chó. Nhưng sự thật lại đau thắt: lão dùng chính thứ ấy để ra đi, giữ trọn mảnh vườn nguyên vẹn cho con và giữ sạch lòng tự trọng.",
+      "startMs": 49164.0,
+      "audioStartMs": 49464.0,
+      "audioEndMs": 61488.0,
+      "endMs": 62238.0,
+      "audioDurationMs": 12024.0,
+      "wordCount": 41,
+      "words": [
+        {
+          "text": "Ngỡ",
+          "startMs": 49564.0,
+          "endMs": 49976.2
+        },
+        {
+          "text": "tưởng",
+          "startMs": 49976.2,
+          "endMs": 50215.6
+        },
+        {
+          "text": "lão",
+          "startMs": 50215.6,
+          "endMs": 50468.2
+        },
+        {
+          "text": "thay",
+          "startMs": 50468.2,
+          "endMs": 50627.8
+        },
+        {
+          "text": "lòng",
+          "startMs": 50627.8,
+          "endMs": 50880.5
+        },
+        {
+          "text": "khi",
+          "startMs": 50880.5,
+          "endMs": 51080.0
+        },
+        {
+          "text": "Binh",
+          "startMs": 51080.0,
+          "endMs": 51306.0
+        },
+        {
+          "text": "Tư",
+          "startMs": 51306.0,
+          "endMs": 51558.7
+        },
+        {
+          "text": "kể",
+          "startMs": 51558.7,
+          "endMs": 51731.5
+        },
+        {
+          "text": "lão",
+          "startMs": 51731.5,
+          "endMs": 51970.9
+        },
+        {
+          "text": "xin",
+          "startMs": 51970.9,
+          "endMs": 52210.3
+        },
+        {
+          "text": "bả",
+          "startMs": 52210.3,
+          "endMs": 52396.5
+        },
+        {
+          "text": "chó.",
+          "startMs": 52396.5,
+          "endMs": 52808.7
+        },
+        {
+          "text": "Nhưng",
+          "startMs": 53702.8,
+          "endMs": 54022.0
+        },
+        {
+          "text": "sự",
+          "startMs": 54022.0,
+          "endMs": 54208.1
+        },
+        {
+          "text": "thật",
+          "startMs": 54208.2,
+          "endMs": 54407.6
+        },
+        {
+          "text": "lại",
+          "startMs": 54407.6,
+          "endMs": 54633.7
+        },
+        {
+          "text": "đau",
+          "startMs": 54633.7,
+          "endMs": 54819.8
+        },
+        {
+          "text": "thắt:",
+          "startMs": 54819.8,
+          "endMs": 55059.2
+        },
+        {
+          "text": "lão",
+          "startMs": 55325.2,
+          "endMs": 55604.4
+        },
+        {
+          "text": "dùng",
+          "startMs": 55604.4,
+          "endMs": 55870.4
+        },
+        {
+          "text": "chính",
+          "startMs": 55870.4,
+          "endMs": 56096.5
+        },
+        {
+          "text": "thứ",
+          "startMs": 56096.5,
+          "endMs": 56269.3
+        },
+        {
+          "text": "ấy",
+          "startMs": 56269.3,
+          "endMs": 56468.8
+        },
+        {
+          "text": "để",
+          "startMs": 56468.8,
+          "endMs": 56628.4
+        },
+        {
+          "text": "ra",
+          "startMs": 56628.4,
+          "endMs": 56787.9
+        },
+        {
+          "text": "đi,",
+          "startMs": 56787.9,
+          "endMs": 57093.7
+        },
+        {
+          "text": "giữ",
+          "startMs": 57280.0,
+          "endMs": 57506.0
+        },
+        {
+          "text": "trọn",
+          "startMs": 57506.0,
+          "endMs": 57772.0
+        },
+        {
+          "text": "mảnh",
+          "startMs": 57772.0,
+          "endMs": 58024.6
+        },
+        {
+          "text": "vườn",
+          "startMs": 58024.6,
+          "endMs": 58264.0
+        },
+        {
+          "text": "nguyên",
+          "startMs": 58264.0,
+          "endMs": 58490.1
+        },
+        {
+          "text": "vẹn",
+          "startMs": 58490.1,
+          "endMs": 58716.1
+        },
+        {
+          "text": "cho",
+          "startMs": 58716.1,
+          "endMs": 58862.4
+        },
+        {
+          "text": "con",
+          "startMs": 58862.4,
+          "endMs": 59181.5
+        },
+        {
+          "text": "và",
+          "startMs": 59181.5,
+          "endMs": 59314.5
+        },
+        {
+          "text": "giữ",
+          "startMs": 59314.5,
+          "endMs": 59527.3
+        },
+        {
+          "text": "sạch",
+          "startMs": 59527.3,
+          "endMs": 59780.0
+        },
+        {
+          "text": "lòng",
+          "startMs": 59780.0,
+          "endMs": 60032.6
+        },
+        {
+          "text": "tự",
+          "startMs": 60032.6,
+          "endMs": 60232.1
+        },
+        {
+          "text": "trọng.",
+          "startMs": 60232.1,
+          "endMs": 60577.8
+        }
+      ],
+      "chunks": [
+        {
+          "startMs": 49564.0,
+          "endMs": 51731.5,
+          "words": [
+            {
+              "text": "Ngỡ",
+              "startMs": 49564.0,
+              "endMs": 49976.2
+            },
+            {
+              "text": "tưởng",
+              "startMs": 49976.2,
+              "endMs": 50215.6
+            },
+            {
+              "text": "lão",
+              "startMs": 50215.6,
+              "endMs": 50468.2
+            },
+            {
+              "text": "thay",
+              "startMs": 50468.2,
+              "endMs": 50627.8
+            },
+            {
+              "text": "lòng",
+              "startMs": 50627.8,
+              "endMs": 50880.5
+            },
+            {
+              "text": "khi",
+              "startMs": 50880.5,
+              "endMs": 51080.0
+            },
+            {
+              "text": "Binh",
+              "startMs": 51080.0,
+              "endMs": 51306.0
+            },
+            {
+              "text": "Tư",
+              "startMs": 51306.0,
+              "endMs": 51558.7
+            },
+            {
+              "text": "kể",
+              "startMs": 51558.7,
+              "endMs": 51731.5
+            }
+          ]
+        },
+        {
+          "startMs": 51731.5,
+          "endMs": 52808.7,
+          "words": [
+            {
+              "text": "lão",
+              "startMs": 51731.5,
+              "endMs": 51970.9
+            },
+            {
+              "text": "xin",
+              "startMs": 51970.9,
+              "endMs": 52210.3
+            },
+            {
+              "text": "bả",
+              "startMs": 52210.3,
+              "endMs": 52396.5
+            },
+            {
+              "text": "chó.",
+              "startMs": 52396.5,
+              "endMs": 52808.7
+            }
+          ]
+        },
+        {
+          "startMs": 53702.8,
+          "endMs": 55059.2,
+          "words": [
+            {
+              "text": "Nhưng",
+              "startMs": 53702.8,
+              "endMs": 54022.0
+            },
+            {
+              "text": "sự",
+              "startMs": 54022.0,
+              "endMs": 54208.1
+            },
+            {
+              "text": "thật",
+              "startMs": 54208.2,
+              "endMs": 54407.6
+            },
+            {
+              "text": "lại",
+              "startMs": 54407.6,
+              "endMs": 54633.7
+            },
+            {
+              "text": "đau",
+              "startMs": 54633.7,
+              "endMs": 54819.8
+            },
+            {
+              "text": "thắt:",
+              "startMs": 54819.8,
+              "endMs": 55059.2
+            }
+          ]
+        },
+        {
+          "startMs": 55325.2,
+          "endMs": 57093.7,
+          "words": [
+            {
+              "text": "lão",
+              "startMs": 55325.2,
+              "endMs": 55604.4
+            },
+            {
+              "text": "dùng",
+              "startMs": 55604.4,
+              "endMs": 55870.4
+            },
+            {
+              "text": "chính",
+              "startMs": 55870.4,
+              "endMs": 56096.5
+            },
+            {
+              "text": "thứ",
+              "startMs": 56096.5,
+              "endMs": 56269.3
+            },
+            {
+              "text": "ấy",
+              "startMs": 56269.3,
+              "endMs": 56468.8
+            },
+            {
+              "text": "để",
+              "startMs": 56468.8,
+              "endMs": 56628.4
+            },
+            {
+              "text": "ra",
+              "startMs": 56628.4,
+              "endMs": 56787.9
+            },
+            {
+              "text": "đi,",
+              "startMs": 56787.9,
+              "endMs": 57093.7
+            }
+          ]
+        },
+        {
+          "startMs": 57280.0,
+          "endMs": 59314.5,
+          "words": [
+            {
+              "text": "giữ",
+              "startMs": 57280.0,
+              "endMs": 57506.0
+            },
+            {
+              "text": "trọn",
+              "startMs": 57506.0,
+              "endMs": 57772.0
+            },
+            {
+              "text": "mảnh",
+              "startMs": 57772.0,
+              "endMs": 58024.6
+            },
+            {
+              "text": "vườn",
+              "startMs": 58024.6,
+              "endMs": 58264.0
+            },
+            {
+              "text": "nguyên",
+              "startMs": 58264.0,
+              "endMs": 58490.1
+            },
+            {
+              "text": "vẹn",
+              "startMs": 58490.1,
+              "endMs": 58716.1
+            },
+            {
+              "text": "cho",
+              "startMs": 58716.1,
+              "endMs": 58862.4
+            },
+            {
+              "text": "con",
+              "startMs": 58862.4,
+              "endMs": 59181.5
+            },
+            {
+              "text": "và",
+              "startMs": 59181.5,
+              "endMs": 59314.5
+            }
+          ]
+        },
+        {
+          "startMs": 59314.5,
+          "endMs": 60577.8,
+          "words": [
+            {
+              "text": "giữ",
+              "startMs": 59314.5,
+              "endMs": 59527.3
+            },
+            {
+              "text": "sạch",
+              "startMs": 59527.3,
+              "endMs": 59780.0
+            },
+            {
+              "text": "lòng",
+              "startMs": 59780.0,
+              "endMs": 60032.6
+            },
+            {
+              "text": "tự",
+              "startMs": 60032.6,
+              "endMs": 60232.1
+            },
+            {
+              "text": "trọng.",
+              "startMs": 60232.1,
+              "endMs": 60577.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "key": "ending",
+      "titleCard": "LÃO HẠC · 1943",
+      "palette": "night",
+      "text": "Nếu là người con trở về, bạn sẽ nhận mảnh vườn này thế nào? Hãy đọc lại Lão Hạc của Nam Cao.",
+      "startMs": 62238.0,
+      "audioStartMs": 62588.0,
+      "audioEndMs": 69932.0,
+      "endMs": 72132.0,
+      "audioDurationMs": 7344.0,
+      "wordCount": 22,
+      "words": [
+        {
+          "text": "Nếu",
+          "startMs": 62688.0,
+          "endMs": 63100.2
+        },
+        {
+          "text": "là",
+          "startMs": 63100.2,
+          "endMs": 63206.6
+        },
+        {
+          "text": "người",
+          "startMs": 63206.6,
+          "endMs": 63419.4
+        },
+        {
+          "text": "con",
+          "startMs": 63419.4,
+          "endMs": 63672.0
+        },
+        {
+          "text": "trở",
+          "startMs": 63672.0,
+          "endMs": 63858.2
+        },
+        {
+          "text": "về,",
+          "startMs": 63858.2,
+          "endMs": 64204.0
+        },
+        {
+          "text": "bạn",
+          "startMs": 64376.8,
+          "endMs": 64682.7
+        },
+        {
+          "text": "sẽ",
+          "startMs": 64682.7,
+          "endMs": 64829.0
+        },
+        {
+          "text": "nhận",
+          "startMs": 64829.0,
+          "endMs": 65068.3
+        },
+        {
+          "text": "mảnh",
+          "startMs": 65068.3,
+          "endMs": 65321.0
+        },
+        {
+          "text": "vườn",
+          "startMs": 65321.0,
+          "endMs": 65520.4
+        },
+        {
+          "text": "này",
+          "startMs": 65520.5,
+          "endMs": 65706.6
+        },
+        {
+          "text": "thế",
+          "startMs": 65706.6,
+          "endMs": 65839.6
+        },
+        {
+          "text": "nào?",
+          "startMs": 65839.6,
+          "endMs": 66172.0
+        },
+        {
+          "text": "Hãy",
+          "startMs": 67066.2,
+          "endMs": 67332.2
+        },
+        {
+          "text": "đọc",
+          "startMs": 67332.2,
+          "endMs": 67531.6
+        },
+        {
+          "text": "lại",
+          "startMs": 67531.6,
+          "endMs": 67771.0
+        },
+        {
+          "text": "Lão",
+          "startMs": 67771.0,
+          "endMs": 68023.6
+        },
+        {
+          "text": "Hạc",
+          "startMs": 68023.6,
+          "endMs": 68263.0
+        },
+        {
+          "text": "của",
+          "startMs": 68263.0,
+          "endMs": 68396.0
+        },
+        {
+          "text": "Nam",
+          "startMs": 68396.0,
+          "endMs": 68661.9
+        },
+        {
+          "text": "Cao.",
+          "startMs": 68661.9,
+          "endMs": 69034.2
+        }
+      ],
+      "chunks": [
+        {
+          "startMs": 62688.0,
+          "endMs": 64204.0,
+          "words": [
+            {
+              "text": "Nếu",
+              "startMs": 62688.0,
+              "endMs": 63100.2
+            },
+            {
+              "text": "là",
+              "startMs": 63100.2,
+              "endMs": 63206.6
+            },
+            {
+              "text": "người",
+              "startMs": 63206.6,
+              "endMs": 63419.4
+            },
+            {
+              "text": "con",
+              "startMs": 63419.4,
+              "endMs": 63672.0
+            },
+            {
+              "text": "trở",
+              "startMs": 63672.0,
+              "endMs": 63858.2
+            },
+            {
+              "text": "về,",
+              "startMs": 63858.2,
+              "endMs": 64204.0
+            }
+          ]
+        },
+        {
+          "startMs": 64376.8,
+          "endMs": 66172.0,
+          "words": [
+            {
+              "text": "bạn",
+              "startMs": 64376.8,
+              "endMs": 64682.7
+            },
+            {
+              "text": "sẽ",
+              "startMs": 64682.7,
+              "endMs": 64829.0
+            },
+            {
+              "text": "nhận",
+              "startMs": 64829.0,
+              "endMs": 65068.3
+            },
+            {
+              "text": "mảnh",
+              "startMs": 65068.3,
+              "endMs": 65321.0
+            },
+            {
+              "text": "vườn",
+              "startMs": 65321.0,
+              "endMs": 65520.4
+            },
+            {
+              "text": "này",
+              "startMs": 65520.5,
+              "endMs": 65706.6
+            },
+            {
+              "text": "thế",
+              "startMs": 65706.6,
+              "endMs": 65839.6
+            },
+            {
+              "text": "nào?",
+              "startMs": 65839.6,
+              "endMs": 66172.0
+            }
+          ]
+        },
+        {
+          "startMs": 67066.2,
+          "endMs": 69034.2,
+          "words": [
+            {
+              "text": "Hãy",
+              "startMs": 67066.2,
+              "endMs": 67332.2
+            },
+            {
+              "text": "đọc",
+              "startMs": 67332.2,
+              "endMs": 67531.6
+            },
+            {
+              "text": "lại",
+              "startMs": 67531.6,
+              "endMs": 67771.0
+            },
+            {
+              "text": "Lão",
+              "startMs": 67771.0,
+              "endMs": 68023.6
+            },
+            {
+              "text": "Hạc",
+              "startMs": 68023.6,
+              "endMs": 68263.0
+            },
+            {
+              "text": "của",
+              "startMs": 68263.0,
+              "endMs": 68396.0
+            },
+            {
+              "text": "Nam",
+              "startMs": 68396.0,
+              "endMs": 68661.9
+            },
+            {
+              "text": "Cao.",
+              "startMs": 68661.9,
+              "endMs": 69034.2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
